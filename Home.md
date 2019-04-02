@@ -61,8 +61,8 @@ others
 
 **Step2: Use Repository in your code**
 
-       `@Service`
-       `public class EmployeeServiceImpl implements EmployeeService {`
+     `@Service`
+     `public class EmployeeServiceImpl implements EmployeeService {`
 
 	`private EmployeeRepository employeeRepository;`
 	
@@ -75,5 +75,5 @@ others
 	`public List<Employee> findAll() {`
 		`return employeeRepository.findAll();`
 	`}`
-       `}`
+     `}`
 
